@@ -41,36 +41,33 @@ Before you start you gotta have a properly configured [resource pack](https://mi
 4 Possibilities all self-explanatory 
 
 when the value is more than (number)
-`
-{
+
+```{
 "compareWith":"moreThan"
 "number":(number)
 
-}
-`
+}```
 
 When the value is less than (number)
-`
-{
+
+```{
 "compareWith":"lessThan"
 "number":(number)
 
-}
-`
+}```
 
 When value equals (number)
-`
-{
+
+```{
 "compareWith":"equals"
 "number":(number)
 
-}
-`
+}```
+
 When the value is between (number2) and (number)
-`
-{
+
+```{
 "compareWith":"between"
 "number":(number)
 "number2":(number2)
-}
-`
+}```
