@@ -1,4 +1,4 @@
-Before you start you gotta have a properly configured [resource pack](https://minecraft.fandom.com/wiki/Resource_Pack#Sounds) and [sounds.json](https://minecraft.fandom.com/wiki/Sounds.json)
+````Before you start you gotta have a properly configured [resource pack](https://minecraft.fandom.com/wiki/Resource_Pack#Sounds) and [sounds.json](https://minecraft.fandom.com/wiki/Sounds.json)
 
 ***
 
@@ -42,19 +42,23 @@ Before you start you gotta have a properly configured [resource pack](https://mi
 
 when the value is more than (number)
 
-```{
+```
+{
 "compareWith":"moreThan"
 "number":(number)
 
-}```
+}
+```
 
 When the value is less than (number)
 
-```{
+```
+{
 "compareWith":"lessThan"
 "number":(number)
 
-}```
+}
+```
 
 When value equals (number)
 
@@ -66,8 +70,10 @@ When value equals (number)
 
 When the value is between (number2) and (number)
 
-```{
+```
+{
 "compareWith":"between"
 "number":(number)
 "number2":(number2)
-}```
+}
+```
