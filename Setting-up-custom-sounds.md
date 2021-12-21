@@ -1,4 +1,4 @@
-````Before you start you gotta have a properly configured [resource pack](https://minecraft.fandom.com/wiki/Resource_Pack#Sounds) and [sounds.json](https://minecraft.fandom.com/wiki/Sounds.json)
+Before you start you gotta have a properly configured [resource pack](https://minecraft.fandom.com/wiki/Resource_Pack#Sounds) and [sounds.json](https://minecraft.fandom.com/wiki/Sounds.json)
 
 ***
 
@@ -62,11 +62,13 @@ When the value is less than (number)
 
 When value equals (number)
 
-```{
+```
+{
 "compareWith":"equals"
 "number":(number)
 
-}```
+}
+```
 
 When the value is between (number2) and (number)
 
