@@ -15,6 +15,8 @@ Before you start you gotta have a properly configured [resource pack](https://mi
 
 **biome** String identifier which determines which biome the music should play in
 
+**biomeCategory** String which determines which biome category the music should play in
+
 **structure** String identifier which determines which structure the music should play in
 
 **isInWater** Bool for if the player is in the water or not
