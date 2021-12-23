@@ -29,12 +29,20 @@ Before you start you gotta have a properly configured [resource pack](https://mi
 
 **entities** String Array of entity identifiers
 
+**playOnDragon** Bool that checks if there is a current bossbar includes a dragon bossfight (that's how vanilla handles dragon music xd)
+
+**playOnCredits** Bool that checks if the music should play on the credits screen
+
+
+
 
 **x**,**y**,**z** The players x,y,z custom number format (explained below)
 
 **timeOfDay** The dimensions time of day custom number format
 
 **temp** The current temperature of the block the player is in custom number format
+
+
 
 
 ### custom number format
